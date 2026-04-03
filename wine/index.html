@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rare Sip | Elegance in Every Pour</title>
+    <meta name="description" content="Experience Napa Valley's finest rich, silky and effortlessly balanced wines.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">THE RARE SIP</a>
+            <div class="nav-links">
+                <a href="index.html#shop">Shop</a>
+                <a href="index.html#story">Our Story</a>
+                <a href="index.html#experience">Experience</a>
+            </div>
+            <div class="nav-actions">
+                <a href="dashboard.html" class="user-btn" aria-label="User Dashboard">
+                    <i class="far fa-user"></i>
+                </a>
+                <button class="cart-btn" id="cart-btn" aria-label="Open cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content fade-in-up">
+            <p class="subtitle">THE RARE SIP</p>
+            <h1>Elegance in <span class="text-gold">Every Pour</span></h1>
+            <p class="hero-desc">Experience Napa Valley's finest — rich, silky and effortlessly balanced. Unlock our collection of exclusively crafted wines.</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">Explore Our Collection</a>
+                <a href="#story" class="btn btn-outline">Our Story</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Signature Collection -->
+    <section id="shop" class="signature-collection section-padding">
+        <div class="container text-center">
+            <h2 class="section-title fade-in">The Signature Collection</h2>
+            <p class="section-desc fade-in">Handpicked selections from our finest vintages, each one carefully selected for exceptional aroma and complexity.</p>
+            
+            <div class="wine-grid" id="wine-grid">
+                <!-- Wines will be injected here via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Soul of the Soil -->
+    <section id="story" class="soul-of-soil section-padding bg-light">
+        <div class="container">
+            <div class="split-layout">
+                <div class="image-wrapper reveal-left">
+                    <img src="https://images.unsplash.com/photo-1627626651107-7ce593b9bd76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3aW5lJTIwdGFzdGluZyUyMGdsYXNzZXN8ZW58MXx8fHwxNzcyNjkyOTY3fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Wine tasting in progress" class="rounded-img shadow-lg">
+                </div>
+                <div class="content-wrapper reveal-right">
+                    <h2 class="section-title text-left">The Soul of the Soil</h2>
+                    <p class="desc-text">Our terroir-focused approach captures the soul and character of Napa Valley at its finest. We cultivate both art & science from soil to glass, creating wines that embody the spirit of California's unique terroir and innovative winemaking techniques.</p>
+                    <p class="desc-text">Each bottle tells a story — one steeped in rich tradition, commitment to excellence, and respect for the land.</p>
+                    
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="icon-circle"><i class="far fa-calendar-alt"></i></div>
+                            <h4>100% Organic</h4>
+                            <p>Sustainably farmed</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="icon-circle"><i class="fas fa-tint"></i></div>
+                            <h4>Barrel Perfection</h4>
+                            <p>French oak barrels</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience the Estate -->
+    <section id="experience" class="experience section-padding">
+        <div class="container text-center">
+            <h2 class="section-title fade-in">Experience the Estate</h2>
+            <p class="section-desc fade-in">Visit our historic estate to enjoy exclusive tastings, scenic vineyard tours, and a taste of Napa Valley terroir.</p>
+            
+            <div class="experience-grid">
+                <div class="experience-card fade-in" style="animation-delay: 0.1s">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1627626651107-7ce593b9bd76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3aW5lJTIwdGFzdGluZyUyMGdsYXNzZXN8ZW58MXx8fHwxNzcyNjkyOTY3fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Private Tastings">
+                    </div>
+                    <div class="card-content">
+                        <h3>Private Tastings</h3>
+                        <p>Intimate wine tastings led by our expert sommeliers in our historic cellar.</p>
+                        <a href="#" class="btn-link">Book Now &rarr;</a>
+                    </div>
+                </div>
+                
+                <div class="experience-card fade-in" style="animation-delay: 0.2s">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1761067673447-77c9a6849def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2aW5leWFyZCUyMHJvd3MlMjBsYW5kc2NhcGV8ZW58MXx8fHwxNzcyNjkyOTY3fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Vineyard Tours">
+                    </div>
+                    <div class="card-content">
+                        <h3>Vineyard Tours</h3>
+                        <p>Walk through our historic vineyards and learn about our sustainable practices.</p>
+                        <a href="#" class="btn-link">Learn More &rarr;</a>
+                    </div>
+                </div>
+                
+                <div class="experience-card fade-in" style="animation-delay: 0.3s">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1701596744958-b494dcffe375?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3aW5lJTIwY2VsbGFyJTIwYmFycmVsc3xlbnwxfHx8fDE3NzI2OTI2NDB8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Cellar Dinners">
+                    </div>
+                    <div class="card-content">
+                        <h3>Cellar Dinners</h3>
+                        <p>Exclusive multi-course dinners paired with our finest reserve wines.</p>
+                        <a href="#" class="btn-link">Reserve Seat &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">THE RARE SIP</a>
+                <p>Crafting exceptional wines that express the unique terroir of Napa Valley since 1928.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Red Wines</a></li>
+                    <li><a href="#">White Wines</a></li>
+                    <li><a href="#">Rosé & Sparkling</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Visit</h4>
+                <ul>
+                    <li><a href="#">Tasting Room</a></li>
+                    <li><a href="#">Vineyard Tours</a></li>
+                    <li><a href="#">Private Events</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Rare Sip. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-btn" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">Item added to cart</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

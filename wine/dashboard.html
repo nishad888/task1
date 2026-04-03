@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | The Rare Sip</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-light">
+    <!-- Navbar (always scrolled on dashboard) -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">THE RARE SIP</a>
+            <div class="nav-links">
+                <a href="index.html#shop">Shop</a>
+                <a href="index.html#story">Our Story</a>
+                <a href="index.html#experience">Experience</a>
+            </div>
+            <div class="nav-actions">
+                <a href="dashboard.html" class="user-btn active" aria-label="User Dashboard">
+                    <i class="fas fa-user"></i>
+                </a>
+                <button class="cart-btn" id="cart-btn" aria-label="Open cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <section class="dashboard-section section-padding" style="margin-top: 80px;">
+        <div class="container dashboard-container">
+            
+            <!-- Sidebar -->
+            <aside class="dashboard-sidebar">
+                <div class="user-profile-summary">
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3 class="user-name">Eleanor Vance</h3>
+                    <p class="user-email">eleanor.vance@example.com</p>
+                </div>
+                
+                <ul class="dashboard-nav">
+                    <li><a href="#" class="active"><i class="fas fa-box-open"></i> Order History</a></li>
+                    <li><a href="#"><i class="fas fa-heart"></i> Saved Wines</a></li>
+                    <li><a href="#"><i class="fas fa-map-marker-alt"></i> Address Book</a></li>
+                    <li><a href="#"><i class="fas fa-credit-card"></i> Payment Methods</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Account Settings</a></li>
+                    <li class="logout"><a href="index.html"><i class="fas fa-sign-out-alt"></i> Log Out</a></li>
+                </ul>
+            </aside>
+            
+            <!-- Main Content Area -->
+            <main class="dashboard-content">
+                <div class="dashboard-header">
+                    <h2>Welcome back, Eleanor.</h2>
+                    <p>Manage your orders, saved wines, and personal details.</p>
+                </div>
+
+                <div class="dashboard-cards-grid">
+                    <div class="dashboard-card stat-card">
+                        <div class="stat-icon"><i class="fas fa-wine-bottle"></i></div>
+                        <div class="stat-details">
+                            <h4>Total Orders</h4>
+                            <p class="stat-value">12</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-card stat-card">
+                        <div class="stat-icon"><i class="fas fa-star"></i></div>
+                        <div class="stat-details">
+                            <h4>Loyalty Points</h4>
+                            <p class="stat-value">2,450</p>
+                        </div>
+                    </div>
+                    <div class="dashboard-card stat-card">
+                        <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                        <div class="stat-details">
+                            <h4>Next Tasting</h4>
+                            <p class="stat-value">Nov 15</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card recent-orders">
+                    <h3>Recent Orders</h3>
+                    <div class="table-responsive">
+                        <table class="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>Order #</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Total</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#ORD-8921</td>
+                                    <td>Oct 24, 2026</td>
+                                    <td><span class="status delivered">Delivered</span></td>
+                                    <td>$215.00</td>
+                                    <td><a href="#" class="btn-link">View</a></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7592</td>
+                                    <td>Sep 12, 2026</td>
+                                    <td><span class="status delivered">Delivered</span></td>
+                                    <td>$85.00</td>
+                                    <td><a href="#" class="btn-link">View</a></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-6643</td>
+                                    <td>Jul 05, 2026</td>
+                                    <td><span class="status in-transit">In Transit</span></td>
+                                    <td>$340.00</td>
+                                    <td><a href="#" class="btn-link">View</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">THE RARE SIP</a>
+                <p>Crafting exceptional wines that express the unique terroir of Napa Valley since 1928.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Red Wines</a></li>
+                    <li><a href="#">White Wines</a></li>
+                    <li><a href="#">Rosé & Sparkling</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Visit</h4>
+                <ul>
+                    <li><a href="#">Tasting Room</a></li>
+                    <li><a href="#">Vineyard Tours</a></li>
+                    <li><a href="#">Private Events</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Rare Sip. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-btn" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">Item added to cart</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
